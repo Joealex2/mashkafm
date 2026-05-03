@@ -1,9 +1,12 @@
-<!-- index.html -->
+
+<!-- index.html - MASHKA FM (FIRST MOBILE) -->
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="theme-color" content="#142b3a">
+    <meta name="description" content="MASHKA BOX Training Club - Entrena con nosotros en Latacunga">
     <title>MASHKA BOX Training Club</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,13 +17,20 @@
 </head>
 <body>
 
+<!-- ========== HEADER Y MENÚ ========== -->
 <header class="cabecera">
     <nav class="barra-menu">
         <div class="logo-menu">
             <img src="img/logob.png" alt="Logo Mashka Box">
         </div>
 
-        <div class="enlaces-menu">
+        <button class="menu-hamburguesa" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <div class="enlaces-menu" id="enlacesMenu">
             <a href="#inicio" class="menu">Inicio</a>
             <a href="#servicios" class="menu">Servicios</a>
             <a href="#planes" class="menu">Planes</a>
@@ -31,7 +41,8 @@
     </nav>
 </header>
 
-<section class="dos-columnas">
+<!-- ========== SECCIÓN INICIO ========== -->
+<section class="dos-columnas seccion-inicio">
     <div class="inicio-texto">
         <h1 class="titulo-principal" id="inicio">
             MASHKA <br>
@@ -56,11 +67,12 @@
         </p>
     </div>
 
-    <div>
+    <div class="contenedor-img-principal">
         <img src="img/principal.jpeg" class="img-principal" alt="Imagen principal Mashka Box">
     </div>
 </section>
 
+<!-- ========== SECCIÓN BENEFICIOS ========== -->
 <section class="dos-columnas seccion-beneficios">
     <div class="beneficios-imagen">
         <img src="img/centrogym.jpeg" class="img-servicio" alt="Centro Mashka Box">
@@ -86,6 +98,7 @@
     </div>
 </section>
 
+<!-- ========== SECCIÓN PLANES ========== -->
 <section class="seccion-planes">
     <h2 class="titulo-seccion titulo-planes" id="planes">
         PLANES DE ENTRENAMIENTO
@@ -96,7 +109,8 @@
     </p>
 
     <div class="planes-contenedor">
-        <div class="planes-tabla">
+        <!-- TABLA PARA DESKTOP -->
+        <div class="planes-tabla-desktop">
             <table class="tabla-planes">
                 <tr>
                     <th>PLAN</th>
@@ -145,12 +159,52 @@
             </table>
         </div>
 
+        <!-- TARJETAS PARA MOBILE -->
+        <div class="planes-cards-mobile">
+            <div class="plan-card">
+                <h3>Plan grupal</h3>
+                <p class="precio-card">$30</p>
+                <p class="desc-card">Desde 3 personas</p>
+                <a href="#contacto" class="boton-tabla">Elegir</a>
+            </div>
+
+            <div class="plan-card">
+                <h3>Plan estudiantes</h3>
+                <p class="precio-card">$30</p>
+                <p class="desc-card">Con carnet vigente</p>
+                <a href="#contacto" class="boton-tabla">Elegir</a>
+            </div>
+
+            <div class="plan-card popular-card">
+                <div class="badge-popular">POPULAR</div>
+                <h3>Plan mensual</h3>
+                <p class="precio-card">$35</p>
+                <p class="desc-card">Intenta un mes</p>
+                <a href="#contacto" class="boton-tabla">Elegir</a>
+            </div>
+
+            <div class="plan-card">
+                <h3>Plan trimestral</h3>
+                <p class="precio-card">$95</p>
+                <p class="desc-card">Comprométete 90 días</p>
+                <a href="#contacto" class="boton-tabla">Elegir</a>
+            </div>
+
+            <div class="plan-card">
+                <h3>Plan semestral</h3>
+                <p class="precio-card">$180</p>
+                <p class="desc-card">Convierte tu vida</p>
+                <a href="#contacto" class="boton-tabla">Elegir</a>
+            </div>
+        </div>
+
         <div class="planes-imagen">
             <img src="img/beneficios.jpeg" class="img-planes" alt="Planes Mashka Box">
         </div>
     </div>
 </section>
 
+<!-- ========== SECCIÓN HORARIOS ========== -->
 <section class="dos-columnas seccion-horarios">
     <div class="horarios-imagen">
         <img src="img/fotohorario.jpeg" class="img-horario" alt="Horarios Mashka Box">
@@ -168,37 +222,64 @@
         <div class="bloque-horario-semana">
             <h3 class="subtitulo-horarios">Lunes a viernes</h3>
 
-            <table class="tabla-horario">
-                <tr>
-                    <th>MAÑANA</th>
-                    <th>TARDE / NOCHE</th>
-                </tr>
+            <!-- TABLA PARA DESKTOP -->
+            <div class="tabla-horario-desktop">
+                <table class="tabla-horario">
+                    <tr>
+                        <th>MAÑANA</th>
+                        <th>TARDE / NOCHE</th>
+                    </tr>
 
-                <tr>
-                    <td>5:00 AM</td>
-                    <td>4:00 PM</td>
-                </tr>
+                    <tr>
+                        <td>5:00 AM</td>
+                        <td>4:00 PM</td>
+                    </tr>
 
-                <tr>
-                    <td>6:00 AM</td>
-                    <td>5:00 PM</td>
-                </tr>
+                    <tr>
+                        <td>6:00 AM</td>
+                        <td>5:00 PM</td>
+                    </tr>
 
-                <tr>
-                    <td>7:00 AM</td>
-                    <td>6:00 PM</td>
-                </tr>
+                    <tr>
+                        <td>7:00 AM</td>
+                        <td>6:00 PM</td>
+                    </tr>
 
-                <tr>
-                    <td>8:00 AM</td>
-                    <td>7:00 PM</td>
-                </tr>
+                    <tr>
+                        <td>8:00 AM</td>
+                        <td>7:00 PM</td>
+                    </tr>
 
-                <tr>
-                    <td>-</td>
-                    <td>8:00 PM</td>
-                </tr>
-            </table>
+                    <tr>
+                        <td>-</td>
+                        <td>8:00 PM</td>
+                    </tr>
+                </table>
+            </div>
+
+            <!-- CARDS PARA MOBILE -->
+            <div class="horarios-cards-mobile">
+                <div class="horario-card">
+                    <h4>MAÑANA</h4>
+                    <ul>
+                        <li>5:00 AM</li>
+                        <li>6:00 AM</li>
+                        <li>7:00 AM</li>
+                        <li>8:00 AM</li>
+                    </ul>
+                </div>
+
+                <div class="horario-card">
+                    <h4>TARDE / NOCHE</h4>
+                    <ul>
+                        <li>4:00 PM</li>
+                        <li>5:00 PM</li>
+                        <li>6:00 PM</li>
+                        <li>7:00 PM</li>
+                        <li>8:00 PM</li>
+                    </ul>
+                </div>
+            </div>
         </div>
 
         <div class="bloque-horario-sabado">
@@ -212,6 +293,7 @@
     </div>
 </section>
 
+<!-- ========== SECCIÓN UBICACIÓN Y VIDEO ========== -->
 <section class="dos-columnas seccion-ubicacion">
     <div class="ubicacion-info">
         <h2 class="titulo-seccion" id="ubicacion">
@@ -251,6 +333,7 @@
     </div>
 </section>
 
+<!-- ========== SECCIÓN CONTACTO ========== -->
 <section id="contacto" class="seccion-contacto">
     <h2 class="titulo-seccion">CONTACTO</h2>
 
@@ -315,6 +398,7 @@
     </div>
 </section>
 
+<!-- ========== FOOTER ========== -->
 <footer class="pie">
     <div class="footer-contenedor">
         <div class="footer-logo">
@@ -345,6 +429,25 @@
         <p>© 2026 MASHKA BOX TRAINING CLUB. Todos los derechos reservados.</p>
     </div>
 </footer>
+
+<!-- Script para menú hamburguesa -->
+<script>
+    const menuToggle = document.getElementById('menuToggle');
+    const enlacesMenu = document.getElementById('enlacesMenu');
+
+    menuToggle.addEventListener('click', function() {
+        enlacesMenu.classList.toggle('active');
+        menuToggle.classList.toggle('active');
+    });
+
+    // Cerrar menú al hacer clic en un enlace
+    document.querySelectorAll('.menu').forEach(link => {
+        link.addEventListener('click', function() {
+            enlacesMenu.classList.remove('active');
+            menuToggle.classList.remove('active');
+        });
+    });
+</script>
 
 </body>
 </html>
